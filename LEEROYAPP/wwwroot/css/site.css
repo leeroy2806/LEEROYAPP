@@ -1,38 +1,182 @@
 html {
-  font-size: 14px;
+    font-size: 14px;
+    position: relative;
+    min-height: 100%;
 }
 
 @media (min-width: 768px) {
-  html {
-    font-size: 16px;
-  }
-}
-
-.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
-  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
-}
-
-.navbar-light .navbar-brand:focus-visible, .navbar-light .navbar-nav .nav-link:focus-visible {
-  outline: 2px solid #212529;
-  outline-offset: 2px;
-  border-radius: 2px;
-  box-shadow: none;
-}
-
-html {
-  position: relative;
-  min-height: 100%;
+    html {
+        font-size: 16px;
+    }
 }
 
 body {
-  margin-bottom: 60px;
+    margin: 0 0 60px 0;
+    background-color: #0b0b0d;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
 }
 
-.form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
-  color: var(--bs-secondary-color);
-  text-align: end;
+a {
+    color: #d4af37;
+    text-decoration: none;
 }
 
-.form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
-  text-align: start;
+    a:hover {
+        color: #e5c158;
+    }
+
+.apex-navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding: 20px 50px;
+    background-color: #111;
+    border-bottom: 1px solid #333;
+    margin-bottom: 1rem;
 }
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+    .logo span {
+        color: #d4af37;
+    }
+
+.apex-nav-links {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 16px;
+}
+
+    .apex-nav-links a {
+        color: #ffffff;
+        text-decoration: none;
+        transition: color 0.2s ease;
+    }
+
+        .apex-nav-links a:hover {
+            color: #d4af37;
+        }
+
+.apex-divider {
+    color: #666;
+}
+
+.apex-auth {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+    .apex-auth a,
+    .apex-auth button {
+        color: #d4af37;
+    }
+
+.btn:focus,
+.btn:active:focus,
+.btn-link.nav-link:focus,
+.form-control:focus,
+.form-check-input:focus {
+    box-shadow: 0 0 0 0.1rem #0b0b0d, 0 0 0 0.25rem rgba(212, 175, 55, 0.5);
+    border-color: #d4af37;
+}
+
+.navbar-light .navbar-brand:focus-visible,
+.navbar-light .navbar-nav .nav-link:focus-visible {
+    outline: 2px solid #d4af37;
+    outline-offset: 2px;
+    border-radius: 2px;
+    box-shadow: none;
+}
+
+.form-floating > .form-control-plaintext::placeholder,
+.form-floating > .form-control::placeholder {
+    color: var(--bs-secondary-color);
+    text-align: end;
+}
+
+.form-floating > .form-control-plaintext:focus::placeholder,
+.form-floating > .form-control:focus::placeholder {
+    text-align: start;
+}
+
+.footer {
+    background-color: #111;
+    border-top: 1px solid #333;
+    color: #aaaaaa;
+}
+
+
+.apex-auth-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.apex-logout-form {
+    margin: 0;
+    display: inline-flex;
+}
+
+.apex-auth-link {
+    color: #e5e5e5;
+    font-size: 14px;
+    padding: 6px 12px;
+    border-radius: 6px;
+    transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+    .apex-auth-link:hover {
+        color: #d4af37;
+        background-color: rgba(212, 175, 55, 0.08);
+    }
+
+.apex-btn-gold,
+.apex-btn-outline {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 7px 16px;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 6px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.2s ease;
+    line-height: 1.2;
+}
+
+.apex-btn-gold {
+    background-color: #d4af37;
+    color: #0b0b0d;
+    border: 1px solid #d4af37;
+}
+
+    .apex-btn-gold:hover {
+        background-color: #e5c158;
+        border-color: #e5c158;
+        color: #0b0b0d;
+    }
+
+.apex-btn-outline {
+    background-color: transparent;
+    color: #d4af37;
+    border: 1px solid rgba(212, 175, 55, 0.65);
+}
+
+    .apex-btn-outline:hover {
+        background-color: rgba(212, 175, 55, 0.14);
+        border-color: #d4af37;
+        color: #e5c158;
+    }
